@@ -1,0 +1,113 @@
+/* style.css */
+
+/* === Сброс и базовые настройки === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Цветовая палитра — легко менять в одном месте */
+  --bg: #0f0f0f;
+  --surface: #1a1a1a;
+  --border: #222;
+  --text: #e0e0e0;
+  --text-secondary: #888;
+  --text-muted: #777;
+  --btc: #FFD700;
+  --gold: #e6c300;
+  --green: #4ade80;
+  --red: #f87171;
+  --scrollbar-thumb: #FFD700;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'JetBrains Mono', monospace;
+  padding: 1rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  body {
+    padding: 1.5rem;
+  }
+}
+
+/* === Заголовок === */
+header {
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--btc);
+  margin-bottom: 0.25rem;
+}
+
+header p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* === Таблица === */
+.table-container {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.375rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+thead {
+  background-color: var(--surface);
+}
+
+th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+td {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+/* === Классы для данных === */
+.asset-btc { color: var(--btc); font-weight: 500; }
+.asset-gold { color: var(--gold); font-weight: 500; }
+.metric { color: var(--text); }
+.value { text-align: right; font-family: 'JetBrains Mono', monospace; }
+.change-up { color: var(--green); text-align: right; }
+.change-down { color: var(--red); text-align: right; }
+
+/* === Подвал === */
+footer {
+  margin-top: 1.5rem;
+  font-size: 0.7rem;
+  color: #555;
+}
+
+/* === Скроллбар (Chrome/Edge) === */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}

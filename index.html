@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sound Money Dashboard</title>
+
+  <!-- Шрифт -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Внешний CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sound Money Metrics</h1>
+    <p>Real purchasing power of Bitcoin & Gold</p>
+  </header>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Asset</th>
+          <th>Metric</th>
+          <th class="value">Value</th>
+          <th class="value">Change (1Y)</th>
+        </tr>
+      </thead>
+      <tbody id="metrics-table"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    Data updated hourly • No tracking • Self-hostable
+  </footer>
+
+  <div class="mt-4">
+  <button id="copy-btn" class="text-gold hover:underline text-sm">
+    Copy as text table
+  </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
